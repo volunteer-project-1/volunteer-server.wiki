@@ -1,0 +1,1 @@
+![프레젠테이션2](https://user-images.githubusercontent.com/50390565/166508793-35aff357-b8cf-4096-8107-4b0e18bf3753.jpg)
