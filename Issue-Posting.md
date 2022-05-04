@@ -1,10 +1,10 @@
 1. GitHub Actions CI 구축 이슈    
 https://velog.io/@ehgks0000/%EA%B9%83-%EC%95%A1%EC%85%98-MySQL-ci-%EA%B5%AC%EC%B6%95-%EC%9D%B4%EC%8A%88
 
-2. GitHub Actions CD 구축 이슈
+2. GitHub Actions CD 구축 이슈    
 https://velog.io/@ehgks0000/%EA%B9%83-%EC%95%A1%EC%85%98-cd-%EA%B5%AC%EC%B6%95
 
-3. ORM 미사용시 MySQL 반환 값으로 싱글 row가 가능한가?
+3. ORM 미사용시 MySQL 반환 값으로 싱글 row가 가능한가?     
 https://velog.io/@ehgks0000/MySQL-%EB%B0%98%ED%99%98%EA%B0%92%EC%9D%80-%EB%B0%B0%EC%97%B4%EB%A1%9C%EB%A7%8C
 
 4. Node의 메모리 설정과 도커 컨테이너의 자원 할당
