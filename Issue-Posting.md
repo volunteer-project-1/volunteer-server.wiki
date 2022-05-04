@@ -7,6 +7,6 @@ https://velog.io/@ehgks0000/%EA%B9%83-%EC%95%A1%EC%85%98-cd-%EA%B5%AC%EC%B6%95
 3. ORM 미사용시 MySQL 반환 값으로 싱글 row가 가능한가?     
 https://velog.io/@ehgks0000/MySQL-%EB%B0%98%ED%99%98%EA%B0%92%EC%9D%80-%EB%B0%B0%EC%97%B4%EB%A1%9C%EB%A7%8C
 
-4. Node의 메모리 설정과 도커 컨테이너의 자원 할당
+4. 컨테이너 환경에서의 Node 메모리 및 Cpu 자원 관리
 * https://velog.io/@ehgks0000/%EB%8F%84%EC%BB%A4-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EC%A0%9C%ED%95%9C%ED%95%98%EA%B8%B0
 * https://velog.io/@ehgks0000/%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-NodeJS-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC
