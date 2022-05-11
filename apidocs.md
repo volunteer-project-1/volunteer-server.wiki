@@ -9,49 +9,49 @@ GET     "/api/v1/auth/google"           구글 회원가입, 로그인
 
 ## RESUME APIS
 ```
-POST    "/api/v1/resume/video"
+[NOT YET] POST    "/api/v1/resume/video"          비디오 생성하기
 
-POST    "/api/v1/resume/pdf"
-POST    "/api/v1/resume/avatar"
+[NOT YET] POST    "/api/v1/resume/pdf"            pdf 생성하기
+[NOT YET] POST    "/api/v1/resume/avatar"         avatar 생성하기
 
-GET     "/api/v1/resume"
-POST    "/api/v1/resume"
+GET     "/api/v1/resume"                          내 resume 목록 가져오기
+POST    "/api/v1/resume"                          resume 생성하기
 
-GET     "/api/v1/resume/public"
+GET     "/api/v1/resume/public"                   공개한 resume 목록 가져오기
 
-GET     "/api/v1/resume/:id"
-PATCH   "/api/v1/resume/:id"
-DELETE  "/api/v1/resume/:id"
+GET     "/api/v1/resume/:id"                      resume 검색하기
+PATCH   "/api/v1/resume/:id"                      " 수정하기
+DELETE  "/api/v1/resume/:id"                      " 삭제하기 
 
-PATCH   "/api/v1/resume/:id/info"
-DELETE  "/api/v1/resume/:id/info"
+PATCH   "/api/v1/resume/:id/info"                 resume 수정하기
+DELETE  "/api/v1/resume/:id/info"                 resume 삭제하기
 
-PATCH   "/api/v1/resume/:id/education"
-DELETE  "/api/v1/resume/:id/education"
+PATCH   "/api/v1/resume/:id/education"            education 수정하기
+DELETE  "/api/v1/resume/:id/education"            education 삭제하기
 
-PATCH   "/api/v1/resume/:id/career"
-DELETE  "/api/v1/resume/:id/career"
+PATCH   "/api/v1/resume/:id/career"                 career 수정하기
+DELETE  "/api/v1/resume/:id/career"                 career 삭제하기
 
-PATCH   "/api/v1/resume/:id/activity"
-DELETE  "/api/v1/resume/:id/activity"
+PATCH   "/api/v1/resume/:id/activity"               activity 수정하기
+DELETE  "/api/v1/resume/:id/activity"               activity 삭제하기
 
-PATCH   "/api/v1/resume/:id/award"
-DELETE  "/api/v1/resume/:id/award"
+PATCH   "/api/v1/resume/:id/award"                  award 수정하기
+DELETE  "/api/v1/resume/:id/award"                  award 삭제하기
 
-PATCH   "/api/v1/resume/:id/my-video"
-DELETE  "/api/v1/resume/:id/my-video"
+PATCH   "/api/v1/resume/:id/my-video"               my-video 수정하기
+DELETE  "/api/v1/resume/:id/my-video"               my-video 삭제하기
 
-PATCH   "/api/v1/resume/:id/helper-video"
-DELETE  "/api/v1/resume/:id/helper-video"
+PATCH   "/api/v1/resume/:id/helper-video"           helper-video 수정하기
+DELETE  "/api/v1/resume/:id/helper-video"           helper-video 삭제하기
 
-PATCH   "/api/v1/resume/:id/preference"
-DELETE  "/api/v1/resume/:id/preference"
+PATCH   "/api/v1/resume/:id/preference"             preference 수정하기
+DELETE  "/api/v1/resume/:id/preference"             preference 삭제하기
 
-PATCH   "/api/v1/resume/:id/preference-job"
-DELETE  "/api/v1/resume/:id/preference-job"
+PATCH   "/api/v1/resume/:id/preference-job"         preference-job= 수정하기
+DELETE  "/api/v1/resume/:id/preference-job"         preference-job 삭제하기
 
-PATCH   "/api/v1/resume/:id/preference-location"
-DELETE  "/api/v1/resume/:id/preference-location"
+PATCH   "/api/v1/resume/:id/preference-location"    preference-location 수정하기
+DELETE  "/api/v1/resume/:id/preference-location"    preference-location 삭제하기
 ```
 
 ## USER APIS
@@ -180,11 +180,11 @@ __Response__
 
 # RESUME
 
-##  POST "/api/v1/resume/video"  
+##  내 video 생성하기 POST "/api/v1/resume/video"  
 
 __Request__
 ```
-method: GET,
+method: POST,
 url: "/api/v1/user/:id",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -216,7 +216,7 @@ __Response__
 
 -----
 
-## PDF 올리기  PATCH "/api/v1/resume/pdf"
+## [NOT YET] PDF 올리기  PATCH "/api/v1/resume/pdf"
 
 __Request__
 ```
@@ -241,7 +241,7 @@ __Response__
 <br>
 
 -----
-## API 이름 POST "/api/v1/resume/avatar"
+## [NOT YET] avatar 생서하기 POST "/api/v1/resume/avatar"
 
 __Request__
 ```
@@ -269,7 +269,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: GET,
 url: "/api/v1/resume/pdf",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -483,7 +483,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: GET,
 url: "/api/v1/resume/public",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -533,7 +533,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: GET,
 url: "/api/v1/resume/:id",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -634,7 +634,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: PATCH,
 url: "/api/v1/resume/:id",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -780,7 +780,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: PATCH,
 url: "/api/v1/resume/:id/info",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
@@ -845,7 +845,7 @@ __Response__
 
 __Request__
 ```
-method: POST,
+method: PATCH,
 url: "/api/v1/resume/:id/education",
 headers: { // 로그인 쿠키
     "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
