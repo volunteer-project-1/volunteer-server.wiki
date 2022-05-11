@@ -3,8 +3,12 @@
 ## AUTH APIS
 
 ```
-POST    "/api/v1/auth/local/signup"     로컬 회원가입
-GET     "/api/v1/auth/google"           구글 회원가입, 로그인
+POST    "/api/v1/auth/local"                로컬 로그인 user
+POST    "/api/v1/auth/local/company"        로컬 로그인 company
+POST    "/api/v1/auth/local/signup/user"    로컬 회원가입
+POST    "/api/v1/auth/local/signup/company" 로컬 회원가입
+GET     "/api/v1/auth/google"               구글 회원가입, 로그인
+GET     "/api/v1/auth/logout"               로그아웃
 ```
 
 ## RESUME APIS
@@ -66,6 +70,56 @@ GET     "/api/v1/user/:id"
 
 <br>
 
+# AUTH
+
+## Company 로컬 회원가입 POST  "/api/v1/auth/local/signup/company"
+
+__Request__
+```
+method: POST,
+url: "/api/v1/auth/local/signup/company",
+body: {
+    "email": "123@naver.com",
+    "password": "password123",
+    "passwordConfirm": "password123",
+    "name": "네이버"
+}
+```
+
+__Response__
+```
+// 200 OK
+
+{
+    "company": {
+        "id": 4,
+        "name": "naver",
+        "email": "test622@gmail.com",
+        "created_at": "2022-05-10T21:07:19.028Z",
+        "updated_at": "2022-05-10T21:07:19.028Z"
+    }
+}
+```
+
+<br>
+
+## 로그아웃 GET  "/api/v1/auth/logout"
+
+__Request__
+```
+method: GET,
+url: "/api/v1/auth/local/logout",
+headers: { // 로그인 쿠키
+    "Cookie": "connect.sid=s%3A2m27fFbBIif8KguiLfA9JGE_MWnTiHI7.hZ49ZEi%2F00X1DLQwaz%2F40OKhqEvbOuhctztINv17Z9c"
+}
+```
+
+__Response__
+```
+// redirect to home
+```
+
+<br>
 
 # USER
 
